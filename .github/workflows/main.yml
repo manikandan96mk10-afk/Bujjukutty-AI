@@ -28,13 +28,8 @@ jobs:
 
       - name: Build Android APK
         run: |
-          if [ -f gradlew ]; then
-            chmod +x gradlew
-            ./gradlew assembleDebug --stacktrace
-          else
-            echo "ERROR: Gradle wrapper not found"
-            exit 1
-          fi
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4

@@ -77,6 +77,7 @@ public class MainActivity extends Activity {
         input.setHint("Ask Bujjukutty AI...");
         input.setTextColor(Color.WHITE);
         input.setHintTextColor(Color.GRAY);
+
         bottom.addView(input, new LinearLayout.LayoutParams(
             0, -2, 1
         ));
@@ -132,6 +133,7 @@ public class MainActivity extends Activity {
                 connection.setConnectTimeout(20000);
                 connection.setReadTimeout(60000);
                 connection.setDoOutput(true);
+
                 connection.setRequestProperty(
                     "Content-Type", "application/json"
                 );
